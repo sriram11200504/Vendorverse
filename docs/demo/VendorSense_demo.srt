@@ -1,0 +1,271 @@
+1
+00:00:00,500 --> 00:00:01,096
+Hi there!
+
+2
+00:00:01,096 --> 00:00:02,952
+Let me show you VendorSense.
+
+3
+00:00:02,952 --> 00:00:07,259
+Picture the accounts payable desk at a busy factory in Hyderabad.
+
+4
+00:00:07,259 --> 00:00:10,440
+Hundreds of vendor invoices, every single month.
+
+5
+00:00:10,440 --> 00:00:11,301
+And honestly?
+
+6
+00:00:11,301 --> 00:00:14,018
+The same small mistakes, again and again.
+
+7
+00:00:14,018 --> 00:00:22,102
+VendorSense is an AI agent that remembers how your team fixed each one, so you never have to solve the same problem twice.
+
+8
+00:00:23,500 --> 00:00:25,150
+This is the command centre.
+
+9
+00:00:25,150 --> 00:00:26,983
+Up here is the leakage shield.
+
+10
+00:00:26,983 --> 00:00:32,726
+It's the money your team has actually protected: credit notes recovered, and invoices blocked.
+
+11
+00:00:32,726 --> 00:00:36,086
+And every rupee you see here was confirmed by a person.
+
+12
+00:00:36,086 --> 00:00:37,430
+Not guessed by the AI.
+
+13
+00:00:38,800 --> 00:00:41,876
+Just below, the invoices that need you right now.
+
+14
+00:00:41,876 --> 00:00:43,258
+See these purple tags?
+
+15
+00:00:43,258 --> 00:00:45,330
+They mean, I've seen this before.
+
+16
+00:00:45,330 --> 00:00:49,034
+The agent spotted a pattern from that vendor's own history.
+
+17
+00:00:50,433 --> 00:00:52,283
+Getting an invoice in is easy.
+
+18
+00:00:52,283 --> 00:00:53,454
+Just drop in a PDF.
+
+19
+00:00:53,454 --> 00:01:00,974
+VendorSense reads it, works out who the vendor is, and checks every line against the purchase order and the goods receipt.
+
+20
+00:01:00,974 --> 00:01:03,008
+That check is plain, exact maths.
+
+21
+00:01:03,008 --> 00:01:05,043
+The AI never does the arithmetic.
+
+22
+00:01:06,433 --> 00:01:09,414
+Here's an invoice from Godavari Packaging.
+
+23
+00:01:09,414 --> 00:01:12,323
+They've added a freight charge of ₹7,600.
+
+24
+00:01:12,323 --> 00:01:14,026
+Now look at this banner.
+
+25
+00:01:14,026 --> 00:01:14,594
+Déjà vu.
+
+26
+00:01:14,594 --> 00:01:20,129
+Godavari has done this before, and last time, they had to issue a credit note.
+
+27
+00:01:21,500 --> 00:01:24,067
+So, let's ask the agent to investigate.
+
+28
+00:01:24,067 --> 00:01:28,346
+It pulls Godavari's history from Hindsight, its long term memory.
+
+29
+00:01:28,346 --> 00:01:31,638
+On the left, what the AI would say with no memory.
+
+30
+00:01:31,638 --> 00:01:34,600
+On the right, what it says when it remembers.
+
+31
+00:01:34,600 --> 00:01:37,234
+Same invoice, very different confidence.
+
+32
+00:01:38,633 --> 00:01:40,622
+It explains why, in plain words.
+
+33
+00:01:40,622 --> 00:01:42,921
+It gives your team a short checklist.
+
+34
+00:01:42,921 --> 00:01:45,841
+It even drafts the email to the vendor for you.
+
+35
+00:01:45,841 --> 00:01:48,824
+But it never, ever approves anything on its own.
+
+36
+00:01:50,200 --> 00:01:52,441
+A person always makes the final call.
+
+37
+00:01:52,441 --> 00:01:55,834
+And only that human-verified outcome is saved to memory.
+
+38
+00:01:55,834 --> 00:01:59,589
+So the agent learns from real facts, not from its own guesses.
+
+39
+00:02:00,967 --> 00:02:05,077
+Now, what if an invoice comes from a vendor we've never seen before?
+
+40
+00:02:05,077 --> 00:02:06,648
+VendorSense doesn't guess.
+
+41
+00:02:06,648 --> 00:02:09,368
+It flags it, and offers to add them properly.
+
+42
+00:02:10,767 --> 00:02:13,929
+It fills in the details straight from the PDF.
+
+43
+00:02:13,929 --> 00:02:17,298
+Name, GSTIN, address, even the vendor's own code.
+
+44
+00:02:17,298 --> 00:02:19,154
+Then it runs safety checks.
+
+45
+00:02:19,154 --> 00:02:20,460
+Is the GSTIN valid?
+
+46
+00:02:20,460 --> 00:02:24,173
+Is this company already registered under another name?
+
+47
+00:02:25,567 --> 00:02:29,062
+You fill in what the invoice can't tell you, and you approve it.
+
+48
+00:02:29,062 --> 00:02:34,905
+Any purchase orders waiting for this vendor get attached, and from that moment on, the vendor has a memory.
+
+49
+00:02:36,300 --> 00:02:38,447
+Every vendor gets a behaviour DNA.
+
+50
+00:02:38,447 --> 00:02:42,866
+A watch score that tells you, at a glance, who deserves a closer look.
+
+51
+00:02:42,866 --> 00:02:44,887
+Each little tile is one invoice.
+
+52
+00:02:44,887 --> 00:02:48,359
+When the same colour keeps coming back, that's a habit.
+
+53
+00:02:49,733 --> 00:02:52,570
+Open a vendor, and you get their whole story.
+
+54
+00:02:52,570 --> 00:02:55,092
+Every invoice, every mistake, every fix.
+
+55
+00:02:55,092 --> 00:02:57,614
+And with one click, a handover playbook.
+
+56
+00:02:57,614 --> 00:03:00,640
+Perfect for when a new colleague joins the team.
+
+57
+00:03:02,033 --> 00:03:03,372
+You can even just ask.
+
+58
+00:03:03,372 --> 00:03:05,929
+What should I watch out for with Godavari?
+
+59
+00:03:05,929 --> 00:03:11,894
+And it answers from real past cases, with the sources right there, so you can check them yourself.
+
+60
+00:03:13,267 --> 00:03:14,540
+And nothing is hidden.
+
+61
+00:03:14,540 --> 00:03:20,733
+The memory inspector shows exactly what was saved, when it was recalled, and whether it changed the advice.
+
+62
+00:03:20,733 --> 00:03:22,354
+Even the failures are shown.
+
+63
+00:03:23,733 --> 00:03:25,321
+So that's VendorSense.
+
+64
+00:03:25,321 --> 00:03:25,970
+It reads.
+
+65
+00:03:25,970 --> 00:03:26,692
+It checks.
+
+66
+00:03:26,692 --> 00:03:27,630
+It remembers.
+
+67
+00:03:27,630 --> 00:03:32,754
+Your team stays in control, and the same mistake never costs you twice.
+
+68
+00:03:32,754 --> 00:03:34,197
+Thanks for watching!

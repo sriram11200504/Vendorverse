@@ -1,0 +1,266 @@
+[
+  {
+    "file": "D1_SLIS-26-27-0418.pdf",
+    "key": "D1",
+    "vendor": "Sri Lakshmi Industrial Supplies",
+    "invoice_number": "SLIS/26-27/0418",
+    "total": 566400.0,
+    "description": "Interaction 1 - Sri Lakshmi bills an unexpected INR 30,000 freight charge (first occurrence for this vendor)"
+  },
+  {
+    "file": "D2_SLIS-26-27-0457.pdf",
+    "key": "D2",
+    "vendor": "Sri Lakshmi Industrial Supplies",
+    "invoice_number": "SLIS/26-27/0457",
+    "total": 399430.0,
+    "description": "Interaction 2 - same vendor repeats an unsupported freight charge (INR 18,500); memory should change the recommendation"
+  },
+  {
+    "file": "D3_KHPL-INV-0007.pdf",
+    "key": "D3",
+    "vendor": "Kakatiya Hydraulics Pvt. Ltd.",
+    "invoice_number": "KHPL/INV/0007",
+    "total": 172870.0,
+    "description": "Isolation test - new vendor with a similar freight charge and no memory; must not inherit other vendors' history"
+  },
+  {
+    "file": "S1_NFT-2627-0633.pdf",
+    "key": "S1",
+    "vendor": "Nizam Fasteners & Tools",
+    "invoice_number": "NFT/2627/0633",
+    "total": 82600.0,
+    "description": "Perfectly matched invoice (freight within PO allowance)"
+  },
+  {
+    "file": "S2_GPS-26-27-1302.pdf",
+    "key": "S2",
+    "vendor": "Godavari Packaging Solutions",
+    "invoice_number": "GPS/26-27/1302",
+    "total": 190688.0,
+    "description": "Price discrepancy (38 vs PO 35 per carton)"
+  },
+  {
+    "file": "S3_NFT-2627-0641.pdf",
+    "key": "S3",
+    "vendor": "Nizam Fasteners & Tools",
+    "invoice_number": "NFT/2627/0641",
+    "total": 44250.0,
+    "description": "Quantity discrepancy (2,000 invoiced, 1,800 accepted)"
+  },
+  {
+    "file": "S4_SLIS-26-27-0335.pdf",
+    "key": "S4",
+    "vendor": "Sri Lakshmi Industrial Supplies",
+    "invoice_number": "SLIS/26-27/0335",
+    "total": 189980.0,
+    "description": "Duplicate invoice number"
+  },
+  {
+    "file": "S5_GPS-26-27-1310.pdf",
+    "key": "S5",
+    "vendor": "Godavari Packaging Solutions",
+    "invoice_number": "GPS/26-27/1310",
+    "total": 40710.0,
+    "description": "Missing purchase order"
+  },
+  {
+    "file": "S6_NFT-2627-0652.pdf",
+    "key": "S6",
+    "vendor": "Nizam Fasteners & Tools",
+    "invoice_number": "NFT/2627/0652",
+    "total": 33866.0,
+    "description": "Missing goods receipt"
+  },
+  {
+    "file": "S7_GPS-26-27-1315.pdf",
+    "key": "S7",
+    "vendor": "Godavari Packaging Solutions",
+    "invoice_number": "GPS/26-27/1315",
+    "total": 49152.0,
+    "description": "Tax discrepancy (GST 28% vs PO 18%)"
+  },
+  {
+    "file": "S8_SLIS-26-27-0462.pdf",
+    "key": "S8",
+    "vendor": "Sri Lakshmi Industrial Supplies",
+    "invoice_number": "SLIS/26-27/0462",
+    "total": 37524.0,
+    "description": "Vendor identity mismatch (PO belongs to another vendor)"
+  },
+  {
+    "file": "T01_GPS-26-27-1338.pdf",
+    "key": "T01",
+    "vendor": "Godavari Packaging Solutions",
+    "invoice_number": "GPS/26-27/1338",
+    "total": 125080.0,
+    "description": "Godavari's THIRD unsupported freight charge (INR 7,600). D\u00e9j\u00e0 vu should show two earlier credit notes"
+  },
+  {
+    "file": "T02_SLIS-26-27-0471.pdf",
+    "key": "T02",
+    "vendor": "Sri Lakshmi Industrial Supplies",
+    "invoice_number": "SLIS/26-27/0471",
+    "total": 164610.0,
+    "description": "Sri Lakshmi bills an old price again (4,650 vs PO 4,500). D\u00e9j\u00e0 vu should recall credit note CN-SLIS-0031"
+  },
+  {
+    "file": "T03_NFT-2627-0668.pdf",
+    "key": "T03",
+    "vendor": "Nizam Fasteners & Tools",
+    "invoice_number": "NFT/2627/0668",
+    "total": 60416.0,
+    "description": "Freight above the PO allowance (3,400 vs 2,000 allowed, Ex-Works terms)"
+  },
+  {
+    "file": "T04_NFT-2627-0672.pdf",
+    "key": "T04",
+    "vendor": "Nizam Fasteners & Tools",
+    "invoice_number": "NFT/2627/0672",
+    "total": 75756.0,
+    "description": "Possible duplicate: new invoice number but same amount as NFT/2627/0590 from 28 days earlier"
+  },
+  {
+    "file": "T05_KHPL-INV-0011.pdf",
+    "key": "T05",
+    "vendor": "Kakatiya Hydraulics Pvt. Ltd.",
+    "invoice_number": "KHPL/INV/0011",
+    "total": 85432.0,
+    "description": "New vendor, perfectly matched invoice (approve it to give Kakatiya its first clean lesson)"
+  },
+  {
+    "file": "T06_KHPL-INV-0014.pdf",
+    "key": "T06",
+    "vendor": "Kakatiya Hydraulics Pvt. Ltd.",
+    "invoice_number": "KHPL/INV/0014",
+    "total": 144196.0,
+    "description": "Two problems at once: hose kit price 2,600 vs 2,400 AND unexpected freight of 4,000"
+  },
+  {
+    "file": "T07_NFT-2627-0675.pdf",
+    "key": "T07",
+    "vendor": "Nizam Fasteners & Tools",
+    "invoice_number": "NFT/2627/0675",
+    "total": 27376.0,
+    "description": "Item not on the PO: 20 drill bits added to a bolts-and-nuts order"
+  },
+  {
+    "file": "T08_CEC-2026-1183.pdf",
+    "key": "T08",
+    "vendor": "Charminar Electricals & Controls",
+    "invoice_number": "CEC/2026/1183",
+    "total": 15104.0,
+    "description": "Unknown vendor (not in vendor master) quoting a PO that does not exist. Memory must not be written for it"
+  },
+  {
+    "file": "T09_SLIS-26-27-0479.pdf",
+    "key": "T09",
+    "vendor": "Sri Lakshmi Industrial Supplies",
+    "invoice_number": "SLIS/26-27/0479",
+    "total": 87376.0,
+    "description": "Arithmetic error: printed total is INR 1,000 more than lines + GST"
+  },
+  {
+    "file": "T10_GPS-26-27-1344.pdf",
+    "key": "T10",
+    "vendor": "Godavari Packaging Solutions",
+    "invoice_number": "GPS/26-27/1344",
+    "total": 139004.0,
+    "description": "Short delivery: 3,000 cartons invoiced, only 2,750 accepted at stores"
+  },
+  {
+    "file": "T11_SLIS-26-27-0483.pdf",
+    "key": "T11",
+    "vendor": "Sri Lakshmi Industrial Supplies",
+    "invoice_number": "SLIS/26-27/0483",
+    "total": 113575.0,
+    "description": "Clean invoice from Sri Lakshmi (perfect match)"
+  },
+  {
+    "file": "J01_NHT-26-27-0101.pdf",
+    "key": "J01",
+    "vendor": "Nallamala Hydraulics & Tools",
+    "invoice_number": "NHT/26-27/0101",
+    "total": 56522.0,
+    "description": "FIRST invoice. Vendor not in the database: review & add it. After adding, the invoice matches perfectly"
+  },
+  {
+    "file": "J02_NHT-26-27-0108.pdf",
+    "key": "J02",
+    "vendor": "Nallamala Hydraulics & Tools",
+    "invoice_number": "NHT/26-27/0108",
+    "total": 48380.0,
+    "description": "Price mistake: valve billed at 4,100 vs PO 3,850 (overbilled 2,500 + GST)"
+  },
+  {
+    "file": "J03_NHT-26-27-0101.pdf",
+    "key": "J03",
+    "vendor": "Nallamala Hydraulics & Tools",
+    "invoice_number": "NHT/26-27/0101",
+    "total": 56522.0,
+    "description": "Duplicate: J01 sent again with the same invoice number and a new date"
+  },
+  {
+    "file": "J04_NHT-26-27-0115.pdf",
+    "key": "J04",
+    "vendor": "Nallamala Hydraulics & Tools",
+    "invoice_number": "NHT/26-27/0115",
+    "total": 40946.0,
+    "description": "Freight charged (3,500) although PO terms are FOR destination"
+  },
+  {
+    "file": "J05_NHT-26-27-0119.pdf",
+    "key": "J05",
+    "vendor": "Nallamala Hydraulics & Tools",
+    "invoice_number": "NHT/26-27/0119",
+    "total": 37760.0,
+    "description": "Short delivery: 50 filters billed, stores accepted only 42"
+  },
+  {
+    "file": "J06_NHT-26-27-0124.pdf",
+    "key": "J06",
+    "vendor": "Nallamala Hydraulics & Tools",
+    "invoice_number": "NHT/26-27/0124",
+    "total": 37816.0,
+    "description": "Arithmetic error: printed total is 1,000 more than lines + GST"
+  },
+  {
+    "file": "J07_NHT-26-27-0127.pdf",
+    "key": "J07",
+    "vendor": "Nallamala Hydraulics & Tools",
+    "invoice_number": "NHT/26-27/0127",
+    "total": 29500.0,
+    "description": "Item not on the PO: 10 filter elements added to a pumps-only order"
+  },
+  {
+    "file": "J08_NHT-26-27-0131.pdf",
+    "key": "J08",
+    "vendor": "Nallamala Hydraulics & Tools",
+    "invoice_number": "NHT/26-27/0131",
+    "total": 36344.0,
+    "description": "Billed before delivery: no goods receipt (GRN) exists yet for this PO"
+  },
+  {
+    "file": "J09_NHT-26-27-0136.pdf",
+    "key": "J09",
+    "vendor": "Nallamala Hydraulics & Tools",
+    "invoice_number": "NHT/26-27/0136",
+    "total": 64192.0,
+    "description": "SAME price mistake again (valve 4,100). Resolve J02 first: Deja vu should recall it"
+  },
+  {
+    "file": "J10_NHT-26-27-0140.pdf",
+    "key": "J10",
+    "vendor": "Nallamala Hydraulics & Tools",
+    "invoice_number": "NHT/26-27/0140",
+    "total": 27612.0,
+    "description": "Identity check: GSTIN printed with one wrong character (...Z8 instead of ...Z7)"
+  },
+  {
+    "file": "J11_NHT-26-27-0144.pdf",
+    "key": "J11",
+    "vendor": "Nallamala Hydraulics & Tools",
+    "invoice_number": "NHT/26-27/0144",
+    "total": 29736.0,
+    "description": "Clean invoice: everything matches. Approve it as good behaviour"
+  }
+]

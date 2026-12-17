@@ -1,0 +1,47 @@
+Scene 1 (s01):
+Hi there! Let me show you VendorSense. Picture the accounts payable desk at a busy factory in Hyderabad. Hundreds of vendor invoices, every single month. And honestly? The same small mistakes, again and again. VendorSense is an AI agent that remembers how your team fixed each one, so you never have to solve the same problem twice.
+
+Scene 2 (s01):
+This is the command centre. Up here is the leakage shield. It's the money your team has actually protected: credit notes recovered, and invoices blocked. And every rupee you see here was confirmed by a person. Not guessed by the AI.
+
+Scene 3 (s02):
+Just below, the invoices that need you right now. See these purple tags? They mean, I've seen this before. The agent spotted a pattern from that vendor's own history.
+
+Scene 4 (s03):
+Getting an invoice in is easy. Just drop in a PDF. VendorSense reads it, works out who the vendor is, and checks every line against the purchase order and the goods receipt. That check is plain, exact maths. The AI never does the arithmetic.
+
+Scene 5 (s04):
+Here's an invoice from Godavari Packaging. They've added a freight charge of ₹7,600. Now look at this banner. Déjà vu. Godavari has done this before, and last time, they had to issue a credit note.
+
+Scene 6 (s05):
+So, let's ask the agent to investigate. It pulls Godavari's history from Hindsight, its long term memory. On the left, what the AI would say with no memory. On the right, what it says when it remembers. Same invoice, very different confidence.
+
+Scene 7 (s06):
+It explains why, in plain words. It gives your team a short checklist. It even drafts the email to the vendor for you. But it never, ever approves anything on its own.
+
+Scene 8 (s07):
+A person always makes the final call. And only that human-verified outcome is saved to memory. So the agent learns from real facts, not from its own guesses.
+
+Scene 9 (s08):
+Now, what if an invoice comes from a vendor we've never seen before? VendorSense doesn't guess. It flags it, and offers to add them properly.
+
+Scene 10 (s09):
+It fills in the details straight from the PDF. Name, GSTIN, address, even the vendor's own code. Then it runs safety checks. Is the GSTIN valid? Is this company already registered under another name?
+
+Scene 11 (s10):
+You fill in what the invoice can't tell you, and you approve it. Any purchase orders waiting for this vendor get attached, and from that moment on, the vendor has a memory.
+
+Scene 12 (s11):
+Every vendor gets a behaviour DNA. A watch score that tells you, at a glance, who deserves a closer look. Each little tile is one invoice. When the same colour keeps coming back, that's a habit.
+
+Scene 13 (s12):
+Open a vendor, and you get their whole story. Every invoice, every mistake, every fix. And with one click, a handover playbook. Perfect for when a new colleague joins the team.
+
+Scene 14 (s13):
+You can even just ask. What should I watch out for with Godavari? And it answers from real past cases, with the sources right there, so you can check them yourself.
+
+Scene 15 (s14):
+And nothing is hidden. The memory inspector shows exactly what was saved, when it was recalled, and whether it changed the advice. Even the failures are shown.
+
+Scene 16 (s01):
+So that's VendorSense. It reads. It checks. It remembers. Your team stays in control, and the same mistake never costs you twice. Thanks for watching!

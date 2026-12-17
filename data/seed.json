@@ -1,0 +1,1743 @@
+{
+  "_note": "SYNTHETIC DEMO DATA. All companies, people, GSTINs and amounts are fictional.",
+  "company": {
+    "name": "Deccan Precision Components Pvt. Ltd.",
+    "address": [
+      "Plot 42, IDA Pashamylaram, Patancheru Mandal",
+      "Sangareddy District, Telangana 502307"
+    ],
+    "gstin": "36AADCD7712M1Z3"
+  },
+  "vendors": [
+    {
+      "id": "V-1001",
+      "name": "Sri Lakshmi Industrial Supplies",
+      "city": "Hyderabad",
+      "address": [
+        "Plot 17, Phase II, IDA Balanagar",
+        "Hyderabad, Telangana 500037"
+      ],
+      "gstin": "36AAKFS4821K1Z5",
+      "category": "Machine parts & bearings",
+      "payment_terms": "Net 45 days",
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "contact_name": "K. Srinivas Rao",
+      "contact_email": "accounts@srilakshmi-industrial.example",
+      "onboarded_on": "2023-04-12"
+    },
+    {
+      "id": "V-1002",
+      "name": "Godavari Packaging Solutions",
+      "city": "Rajahmundry",
+      "address": [
+        "D.No 4-12, Industrial Estate",
+        "Rajahmundry, Andhra Pradesh 533101"
+      ],
+      "gstin": "37AAHCG7310P1Z8",
+      "category": "Corrugated & export packaging",
+      "payment_terms": "Net 30 days",
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "contact_name": "P. Venkata Ramana",
+      "contact_email": "billing@godavaripack.example",
+      "onboarded_on": "2022-11-03"
+    },
+    {
+      "id": "V-1003",
+      "name": "Nizam Fasteners & Tools",
+      "city": "Hyderabad",
+      "address": [
+        "Shed 9, IDA Jeedimetla",
+        "Hyderabad, Telangana 500055"
+      ],
+      "gstin": "36AABFN2290Q1Z2",
+      "category": "Fasteners & cutting tools",
+      "payment_terms": "Net 60 days",
+      "freight_terms": "Ex-Works - freight billed at actuals up to the PO freight allowance",
+      "contact_name": "Mohd. Arif Khan",
+      "contact_email": "accounts@nizamfasteners.example",
+      "onboarded_on": "2021-07-19"
+    },
+    {
+      "id": "V-1004",
+      "name": "Kakatiya Hydraulics Pvt. Ltd.",
+      "city": "Warangal",
+      "address": [
+        "Survey No. 112, Mamidipally",
+        "Warangal, Telangana 506166"
+      ],
+      "gstin": "36AAICK5567H1Z9",
+      "category": "Hydraulic cylinders & fittings",
+      "payment_terms": "Net 45 days",
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "contact_name": "B. Raghavendra",
+      "contact_email": "finance@kakatiyahydraulics.example",
+      "onboarded_on": "2026-11-28"
+    }
+  ],
+  "purchase_orders": [
+    {
+      "po_number": "PO-2026-0142",
+      "vendor_id": "V-1001",
+      "po_date": "2026-07-20",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "BRG-7014",
+          "description": "Spindle bearing SKF 7014",
+          "uom": "Nos",
+          "quantity": 40,
+          "unit_price": 4500
+        },
+        {
+          "item_code": "LMB-20",
+          "description": "Linear motion block 20mm",
+          "uom": "Nos",
+          "quantity": 30,
+          "unit_price": 2650
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0167",
+      "vendor_id": "V-1001",
+      "po_date": "2026-08-10",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "BRG-32210",
+          "description": "Taper roller bearing 32210",
+          "uom": "Nos",
+          "quantity": 40,
+          "unit_price": 1780
+        },
+        {
+          "item_code": "GRL-1200",
+          "description": "Hardened guide rail 1200mm",
+          "uom": "Nos",
+          "quantity": 20,
+          "unit_price": 3000
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0189",
+      "vendor_id": "V-1001",
+      "po_date": "2026-09-15",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "CHK-160",
+          "description": "3-jaw lathe chuck 160mm",
+          "uom": "Nos",
+          "quantity": 5,
+          "unit_price": 18400
+        },
+        {
+          "item_code": "CPM-050",
+          "description": "Coolant pump 0.5 HP",
+          "uom": "Nos",
+          "quantity": 12,
+          "unit_price": 3000
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0204",
+      "vendor_id": "V-1001",
+      "po_date": "2026-10-12",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "BSC-2580",
+          "description": "Ball screw 25mm x 800mm",
+          "uom": "Nos",
+          "quantity": 10,
+          "unit_price": 7100
+        },
+        {
+          "item_code": "BRG-7014",
+          "description": "Spindle bearing SKF 7014",
+          "uom": "Nos",
+          "quantity": 20,
+          "unit_price": 4500
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0151",
+      "vendor_id": "V-1002",
+      "po_date": "2026-07-28",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "CTN-5PLY",
+          "description": "5-ply export carton 600x400x400",
+          "uom": "Nos",
+          "quantity": 2000,
+          "unit_price": 82
+        },
+        {
+          "item_code": "STR-PP12",
+          "description": "PP strapping roll 12mm",
+          "uom": "Roll",
+          "quantity": 40,
+          "unit_price": 640
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0172",
+      "vendor_id": "V-1002",
+      "po_date": "2026-08-22",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "CTN-3PLY",
+          "description": "3-ply carton 400x300x300",
+          "uom": "Nos",
+          "quantity": 5000,
+          "unit_price": 35
+        },
+        {
+          "item_code": "FOAM-EPE",
+          "description": "EPE foam sheet 10mm",
+          "uom": "Sheet",
+          "quantity": 300,
+          "unit_price": 48
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0193",
+      "vendor_id": "V-1002",
+      "po_date": "2026-09-24",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "CTN-5PLY",
+          "description": "5-ply export carton 600x400x400",
+          "uom": "Nos",
+          "quantity": 1500,
+          "unit_price": 82
+        },
+        {
+          "item_code": "PLT-HT",
+          "description": "Heat-treated wooden pallet",
+          "uom": "Nos",
+          "quantity": 40,
+          "unit_price": 1150
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0215",
+      "vendor_id": "V-1002",
+      "po_date": "2026-10-28",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "CTN-3PLY",
+          "description": "3-ply carton 400x300x300",
+          "uom": "Nos",
+          "quantity": 5000,
+          "unit_price": 35
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0158",
+      "vendor_id": "V-1003",
+      "po_date": "2026-08-05",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 2500,
+      "freight_terms": "Ex-Works - freight billed at actuals up to the PO freight allowance",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "HXB-M12",
+          "description": "Hex bolt M12x60 Gr 8.8",
+          "uom": "Nos",
+          "quantity": 3000,
+          "unit_price": 14
+        },
+        {
+          "item_code": "HXN-M12",
+          "description": "Hex nut M12 Gr 8",
+          "uom": "Nos",
+          "quantity": 3000,
+          "unit_price": 4
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0198",
+      "vendor_id": "V-1003",
+      "po_date": "2026-09-29",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 1800,
+      "freight_terms": "Ex-Works - freight billed at actuals up to the PO freight allowance",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "DRL-HSS10",
+          "description": "HSS drill bit 10mm",
+          "uom": "Nos",
+          "quantity": 60,
+          "unit_price": 185
+        },
+        {
+          "item_code": "END-C12",
+          "description": "Carbide end mill 12mm",
+          "uom": "Nos",
+          "quantity": 24,
+          "unit_price": 1650
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0221",
+      "vendor_id": "V-1003",
+      "po_date": "2026-11-03",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 2200,
+      "freight_terms": "Ex-Works - freight billed at actuals up to the PO freight allowance",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "HXB-M12",
+          "description": "Hex bolt M12x60 Gr 8.8",
+          "uom": "Nos",
+          "quantity": 4000,
+          "unit_price": 14
+        },
+        {
+          "item_code": "WSH-M12",
+          "description": "Spring washer M12",
+          "uom": "Nos",
+          "quantity": 4000,
+          "unit_price": 1.5
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0231",
+      "vendor_id": "V-1001",
+      "po_date": "2026-11-18",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "BRG-7014",
+          "description": "Spindle bearing SKF 7014",
+          "uom": "Nos",
+          "quantity": 60,
+          "unit_price": 4500
+        },
+        {
+          "item_code": "GRL-1200",
+          "description": "Hardened guide rail 1200mm",
+          "uom": "Nos",
+          "quantity": 40,
+          "unit_price": 3000
+        },
+        {
+          "item_code": "CPM-050",
+          "description": "Coolant pump 0.5 HP",
+          "uom": "Nos",
+          "quantity": 20,
+          "unit_price": 3000
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0258",
+      "vendor_id": "V-1001",
+      "po_date": "2026-12-01",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "BRG-32210",
+          "description": "Taper roller bearing 32210",
+          "uom": "Nos",
+          "quantity": 100,
+          "unit_price": 1780
+        },
+        {
+          "item_code": "BSC-2580",
+          "description": "Ball screw 25mm x 800mm",
+          "uom": "Nos",
+          "quantity": 20,
+          "unit_price": 7100
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0263",
+      "vendor_id": "V-1004",
+      "po_date": "2026-12-02",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "HYC-63",
+          "description": "Hydraulic cylinder 63mm bore",
+          "uom": "Nos",
+          "quantity": 8,
+          "unit_price": 14500
+        },
+        {
+          "item_code": "HHK-38",
+          "description": "Hydraulic hose kit 3/8in",
+          "uom": "Set",
+          "quantity": 10,
+          "unit_price": 2400
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0270",
+      "vendor_id": "V-1003",
+      "po_date": "2026-11-25",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 2000,
+      "freight_terms": "Ex-Works - freight billed at actuals up to the PO freight allowance",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "END-C12",
+          "description": "Carbide end mill 12mm",
+          "uom": "Nos",
+          "quantity": 30,
+          "unit_price": 1650
+        },
+        {
+          "item_code": "DRL-HSS10",
+          "description": "HSS drill bit 10mm",
+          "uom": "Nos",
+          "quantity": 100,
+          "unit_price": 185
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0272",
+      "vendor_id": "V-1002",
+      "po_date": "2026-11-26",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "CTN-3PLY",
+          "description": "3-ply carton 400x300x300",
+          "uom": "Nos",
+          "quantity": 4000,
+          "unit_price": 35
+        },
+        {
+          "item_code": "FOAM-EPE",
+          "description": "EPE foam sheet 10mm",
+          "uom": "Sheet",
+          "quantity": 200,
+          "unit_price": 48
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0274",
+      "vendor_id": "V-1003",
+      "po_date": "2026-11-27",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 1500,
+      "freight_terms": "Ex-Works - freight billed at actuals up to the PO freight allowance",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "HXB-M12",
+          "description": "Hex bolt M12x60 Gr 8.8",
+          "uom": "Nos",
+          "quantity": 2000,
+          "unit_price": 14
+        },
+        {
+          "item_code": "HXN-M12",
+          "description": "Hex nut M12 Gr 8",
+          "uom": "Nos",
+          "quantity": 2000,
+          "unit_price": 4
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0276",
+      "vendor_id": "V-1003",
+      "po_date": "2026-12-01",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 1200,
+      "freight_terms": "Ex-Works - freight billed at actuals up to the PO freight allowance",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "WSH-M12",
+          "description": "Spring washer M12",
+          "uom": "Nos",
+          "quantity": 5000,
+          "unit_price": 1.5
+        },
+        {
+          "item_code": "HXN-M12",
+          "description": "Hex nut M12 Gr 8",
+          "uom": "Nos",
+          "quantity": 5000,
+          "unit_price": 4
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0278",
+      "vendor_id": "V-1002",
+      "po_date": "2026-12-02",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "STR-PP12",
+          "description": "PP strapping roll 12mm",
+          "uom": "Roll",
+          "quantity": 60,
+          "unit_price": 640
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0285",
+      "vendor_id": "V-1002",
+      "po_date": "2026-12-03",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "CTN-5PLY",
+          "description": "5-ply export carton 600x400x400",
+          "uom": "Nos",
+          "quantity": 1200,
+          "unit_price": 82
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0287",
+      "vendor_id": "V-1001",
+      "po_date": "2026-12-04",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "BRG-7014",
+          "description": "Spindle bearing SKF 7014",
+          "uom": "Nos",
+          "quantity": 30,
+          "unit_price": 4500
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0289",
+      "vendor_id": "V-1003",
+      "po_date": "2026-12-04",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 2000,
+      "freight_terms": "Ex-Works - freight billed at actuals up to the PO freight allowance",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "END-C12",
+          "description": "Carbide end mill 12mm",
+          "uom": "Nos",
+          "quantity": 20,
+          "unit_price": 1650
+        },
+        {
+          "item_code": "DRL-HSS10",
+          "description": "HSS drill bit 10mm",
+          "uom": "Nos",
+          "quantity": 80,
+          "unit_price": 185
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0291",
+      "vendor_id": "V-1004",
+      "po_date": "2026-12-05",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "HYC-63",
+          "description": "Hydraulic cylinder 63mm bore",
+          "uom": "Nos",
+          "quantity": 4,
+          "unit_price": 14500
+        },
+        {
+          "item_code": "HHK-38",
+          "description": "Hydraulic hose kit 3/8in",
+          "uom": "Set",
+          "quantity": 6,
+          "unit_price": 2400
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0293",
+      "vendor_id": "V-1004",
+      "po_date": "2026-12-06",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "HYC-63",
+          "description": "Hydraulic cylinder 63mm bore",
+          "uom": "Nos",
+          "quantity": 6,
+          "unit_price": 14500
+        },
+        {
+          "item_code": "HHK-38",
+          "description": "Hydraulic hose kit 3/8in",
+          "uom": "Set",
+          "quantity": 12,
+          "unit_price": 2400
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0295",
+      "vendor_id": "V-1003",
+      "po_date": "2026-12-06",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 1500,
+      "freight_terms": "Ex-Works - freight billed at actuals up to the PO freight allowance",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "HXB-M12",
+          "description": "Hex bolt M12x60 Gr 8.8",
+          "uom": "Nos",
+          "quantity": 1000,
+          "unit_price": 14
+        },
+        {
+          "item_code": "HXN-M12",
+          "description": "Hex nut M12 Gr 8",
+          "uom": "Nos",
+          "quantity": 1000,
+          "unit_price": 4
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0299",
+      "vendor_id": "V-1001",
+      "po_date": "2026-12-07",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "CHK-160",
+          "description": "3-jaw lathe chuck 160mm",
+          "uom": "Nos",
+          "quantity": 3,
+          "unit_price": 18400
+        },
+        {
+          "item_code": "CPM-050",
+          "description": "Coolant pump 0.5 HP",
+          "uom": "Nos",
+          "quantity": 6,
+          "unit_price": 3000
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0301",
+      "vendor_id": "V-1002",
+      "po_date": "2026-12-08",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "CTN-3PLY",
+          "description": "3-ply carton 400x300x300",
+          "uom": "Nos",
+          "quantity": 3000,
+          "unit_price": 35
+        },
+        {
+          "item_code": "STR-PP12",
+          "description": "PP strapping roll 12mm",
+          "uom": "Roll",
+          "quantity": 20,
+          "unit_price": 640
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0303",
+      "vendor_id": "V-1001",
+      "po_date": "2026-12-08",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "LMB-20",
+          "description": "Linear motion block 20mm",
+          "uom": "Nos",
+          "quantity": 25,
+          "unit_price": 2650
+        },
+        {
+          "item_code": "GRL-1200",
+          "description": "Hardened guide rail 1200mm",
+          "uom": "Nos",
+          "quantity": 10,
+          "unit_price": 3000
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0331",
+      "vendor_id": "",
+      "vendor_gstin": "36AAFCN5182H1Z7",
+      "vendor_name_on_po": "Nallamala Hydraulics & Tools",
+      "po_date": "2026-12-01",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "PMP-GR20",
+          "description": "Gear pump 20 cc/rev",
+          "uom": "Nos",
+          "quantity": 4,
+          "unit_price": 6200
+        },
+        {
+          "item_code": "VLV-DC10",
+          "description": "Directional control valve NG10",
+          "uom": "Nos",
+          "quantity": 6,
+          "unit_price": 3850
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0333",
+      "vendor_id": "",
+      "vendor_gstin": "36AAFCN5182H1Z7",
+      "vendor_name_on_po": "Nallamala Hydraulics & Tools",
+      "po_date": "2026-12-02",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "VLV-DC10",
+          "description": "Directional control valve NG10",
+          "uom": "Nos",
+          "quantity": 10,
+          "unit_price": 3850
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0335",
+      "vendor_id": "",
+      "vendor_gstin": "36AAFCN5182H1Z7",
+      "vendor_name_on_po": "Nallamala Hydraulics & Tools",
+      "po_date": "2026-12-03",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "SEL-63",
+          "description": "Cylinder seal kit 63mm",
+          "uom": "Set",
+          "quantity": 40,
+          "unit_price": 780
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0337",
+      "vendor_id": "",
+      "vendor_gstin": "36AAFCN5182H1Z7",
+      "vendor_name_on_po": "Nallamala Hydraulics & Tools",
+      "po_date": "2026-12-04",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "FIL-RL10",
+          "description": "Return-line filter element 10 micron",
+          "uom": "Nos",
+          "quantity": 50,
+          "unit_price": 640
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0339",
+      "vendor_id": "",
+      "vendor_gstin": "36AAFCN5182H1Z7",
+      "vendor_name_on_po": "Nallamala Hydraulics & Tools",
+      "po_date": "2026-12-05",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "PRG-250",
+          "description": "Pressure gauge 0-250 bar",
+          "uom": "Nos",
+          "quantity": 30,
+          "unit_price": 520
+        },
+        {
+          "item_code": "SEL-63",
+          "description": "Cylinder seal kit 63mm",
+          "uom": "Set",
+          "quantity": 20,
+          "unit_price": 780
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0341",
+      "vendor_id": "",
+      "vendor_gstin": "36AAFCN5182H1Z7",
+      "vendor_name_on_po": "Nallamala Hydraulics & Tools",
+      "po_date": "2026-12-06",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "PMP-GR20",
+          "description": "Gear pump 20 cc/rev",
+          "uom": "Nos",
+          "quantity": 3,
+          "unit_price": 6200
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0343",
+      "vendor_id": "",
+      "vendor_gstin": "36AAFCN5182H1Z7",
+      "vendor_name_on_po": "Nallamala Hydraulics & Tools",
+      "po_date": "2026-12-08",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "VLV-DC10",
+          "description": "Directional control valve NG10",
+          "uom": "Nos",
+          "quantity": 8,
+          "unit_price": 3850
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0345",
+      "vendor_id": "",
+      "vendor_gstin": "36AAFCN5182H1Z7",
+      "vendor_name_on_po": "Nallamala Hydraulics & Tools",
+      "po_date": "2026-12-09",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "VLV-DC10",
+          "description": "Directional control valve NG10",
+          "uom": "Nos",
+          "quantity": 12,
+          "unit_price": 3850
+        },
+        {
+          "item_code": "PRG-250",
+          "description": "Pressure gauge 0-250 bar",
+          "uom": "Nos",
+          "quantity": 10,
+          "unit_price": 520
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0347",
+      "vendor_id": "",
+      "vendor_gstin": "36AAFCN5182H1Z7",
+      "vendor_name_on_po": "Nallamala Hydraulics & Tools",
+      "po_date": "2026-12-10",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "SEL-63",
+          "description": "Cylinder seal kit 63mm",
+          "uom": "Set",
+          "quantity": 30,
+          "unit_price": 780
+        }
+      ]
+    },
+    {
+      "po_number": "PO-2026-0349",
+      "vendor_id": "",
+      "vendor_gstin": "36AAFCN5182H1Z7",
+      "vendor_name_on_po": "Nallamala Hydraulics & Tools",
+      "po_date": "2026-12-11",
+      "currency": "INR",
+      "tax_rate": 18,
+      "freight_allowed": 0,
+      "freight_terms": "FOR Destination - freight included in unit price",
+      "buyer": "Ramesh Goud (Procurement)",
+      "lines": [
+        {
+          "item_code": "PMP-GR20",
+          "description": "Gear pump 20 cc/rev",
+          "uom": "Nos",
+          "quantity": 2,
+          "unit_price": 6200
+        },
+        {
+          "item_code": "FIL-RL10",
+          "description": "Return-line filter element 10 micron",
+          "uom": "Nos",
+          "quantity": 20,
+          "unit_price": 640
+        }
+      ]
+    }
+  ],
+  "grns": [
+    {
+      "grn_number": "GRN-2026-0388",
+      "po_number": "PO-2026-0142",
+      "received_date": "2026-08-01",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "BRG-7014",
+          "quantity_received": 40,
+          "quantity_accepted": 40
+        },
+        {
+          "item_code": "LMB-20",
+          "quantity_received": 30,
+          "quantity_accepted": 30
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0431",
+      "po_number": "PO-2026-0167",
+      "received_date": "2026-08-25",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "BRG-32210",
+          "quantity_received": 40,
+          "quantity_accepted": 40
+        },
+        {
+          "item_code": "GRL-1200",
+          "quantity_received": 20,
+          "quantity_accepted": 20
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0476",
+      "po_number": "PO-2026-0189",
+      "received_date": "2026-09-27",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "CHK-160",
+          "quantity_received": 5,
+          "quantity_accepted": 5
+        },
+        {
+          "item_code": "CPM-050",
+          "quantity_received": 12,
+          "quantity_accepted": 12
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0519",
+      "po_number": "PO-2026-0204",
+      "received_date": "2026-10-24",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "BSC-2580",
+          "quantity_received": 10,
+          "quantity_accepted": 10
+        },
+        {
+          "item_code": "BRG-7014",
+          "quantity_received": 20,
+          "quantity_accepted": 20
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0402",
+      "po_number": "PO-2026-0151",
+      "received_date": "2026-08-09",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "CTN-5PLY",
+          "quantity_received": 2000,
+          "quantity_accepted": 2000
+        },
+        {
+          "item_code": "STR-PP12",
+          "quantity_received": 40,
+          "quantity_accepted": 40
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0447",
+      "po_number": "PO-2026-0172",
+      "received_date": "2026-09-02",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "CTN-3PLY",
+          "quantity_received": 5000,
+          "quantity_accepted": 5000
+        },
+        {
+          "item_code": "FOAM-EPE",
+          "quantity_received": 300,
+          "quantity_accepted": 300
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0488",
+      "po_number": "PO-2026-0193",
+      "received_date": "2026-10-05",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "CTN-5PLY",
+          "quantity_received": 1500,
+          "quantity_accepted": 1500
+        },
+        {
+          "item_code": "PLT-HT",
+          "quantity_received": 40,
+          "quantity_accepted": 40
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0534",
+      "po_number": "PO-2026-0215",
+      "received_date": "2026-11-07",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "CTN-3PLY",
+          "quantity_received": 4600,
+          "quantity_accepted": 4600
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0419",
+      "po_number": "PO-2026-0158",
+      "received_date": "2026-08-17",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "HXB-M12",
+          "quantity_received": 3000,
+          "quantity_accepted": 3000
+        },
+        {
+          "item_code": "HXN-M12",
+          "quantity_received": 3000,
+          "quantity_accepted": 3000
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0495",
+      "po_number": "PO-2026-0198",
+      "received_date": "2026-10-11",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "DRL-HSS10",
+          "quantity_received": 60,
+          "quantity_accepted": 60
+        },
+        {
+          "item_code": "END-C12",
+          "quantity_received": 24,
+          "quantity_accepted": 24
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0541",
+      "po_number": "PO-2026-0221",
+      "received_date": "2026-11-15",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "HXB-M12",
+          "quantity_received": 4000,
+          "quantity_accepted": 4000
+        },
+        {
+          "item_code": "WSH-M12",
+          "quantity_received": 4000,
+          "quantity_accepted": 4000
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0562",
+      "po_number": "PO-2026-0231",
+      "received_date": "2026-11-29",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "BRG-7014",
+          "quantity_received": 60,
+          "quantity_accepted": 60
+        },
+        {
+          "item_code": "GRL-1200",
+          "quantity_received": 40,
+          "quantity_accepted": 40
+        },
+        {
+          "item_code": "CPM-050",
+          "quantity_received": 20,
+          "quantity_accepted": 20
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0589",
+      "po_number": "PO-2026-0258",
+      "received_date": "2026-12-11",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "BRG-32210",
+          "quantity_received": 100,
+          "quantity_accepted": 100
+        },
+        {
+          "item_code": "BSC-2580",
+          "quantity_received": 20,
+          "quantity_accepted": 20
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0593",
+      "po_number": "PO-2026-0263",
+      "received_date": "2026-12-12",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "HYC-63",
+          "quantity_received": 8,
+          "quantity_accepted": 8
+        },
+        {
+          "item_code": "HHK-38",
+          "quantity_received": 10,
+          "quantity_accepted": 10
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0577",
+      "po_number": "PO-2026-0270",
+      "received_date": "2026-12-06",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "END-C12",
+          "quantity_received": 30,
+          "quantity_accepted": 30
+        },
+        {
+          "item_code": "DRL-HSS10",
+          "quantity_received": 100,
+          "quantity_accepted": 100
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0580",
+      "po_number": "PO-2026-0272",
+      "received_date": "2026-12-05",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "CTN-3PLY",
+          "quantity_received": 4000,
+          "quantity_accepted": 4000
+        },
+        {
+          "item_code": "FOAM-EPE",
+          "quantity_received": 200,
+          "quantity_accepted": 200
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0583",
+      "po_number": "PO-2026-0274",
+      "received_date": "2026-12-07",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "HXB-M12",
+          "quantity_received": 1800,
+          "quantity_accepted": 1800
+        },
+        {
+          "item_code": "HXN-M12",
+          "quantity_received": 2000,
+          "quantity_accepted": 2000
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0591",
+      "po_number": "PO-2026-0278",
+      "received_date": "2026-12-12",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "STR-PP12",
+          "quantity_received": 60,
+          "quantity_accepted": 60
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0602",
+      "po_number": "PO-2026-0285",
+      "received_date": "2026-12-13",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "CTN-5PLY",
+          "quantity_received": 1200,
+          "quantity_accepted": 1200
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0605",
+      "po_number": "PO-2026-0287",
+      "received_date": "2026-12-14",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "BRG-7014",
+          "quantity_received": 30,
+          "quantity_accepted": 30
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0607",
+      "po_number": "PO-2026-0289",
+      "received_date": "2026-12-14",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "END-C12",
+          "quantity_received": 20,
+          "quantity_accepted": 20
+        },
+        {
+          "item_code": "DRL-HSS10",
+          "quantity_received": 80,
+          "quantity_accepted": 80
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0609",
+      "po_number": "PO-2026-0291",
+      "received_date": "2026-12-15",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "HYC-63",
+          "quantity_received": 4,
+          "quantity_accepted": 4
+        },
+        {
+          "item_code": "HHK-38",
+          "quantity_received": 6,
+          "quantity_accepted": 6
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0611",
+      "po_number": "PO-2026-0293",
+      "received_date": "2026-12-15",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "HYC-63",
+          "quantity_received": 6,
+          "quantity_accepted": 6
+        },
+        {
+          "item_code": "HHK-38",
+          "quantity_received": 12,
+          "quantity_accepted": 12
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0613",
+      "po_number": "PO-2026-0295",
+      "received_date": "2026-12-16",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "HXB-M12",
+          "quantity_received": 1000,
+          "quantity_accepted": 1000
+        },
+        {
+          "item_code": "HXN-M12",
+          "quantity_received": 1000,
+          "quantity_accepted": 1000
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0615",
+      "po_number": "PO-2026-0299",
+      "received_date": "2026-12-16",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "CHK-160",
+          "quantity_received": 3,
+          "quantity_accepted": 3
+        },
+        {
+          "item_code": "CPM-050",
+          "quantity_received": 6,
+          "quantity_accepted": 6
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0617",
+      "po_number": "PO-2026-0301",
+      "received_date": "2026-12-16",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "CTN-3PLY",
+          "quantity_received": 2750,
+          "quantity_accepted": 2750
+        },
+        {
+          "item_code": "STR-PP12",
+          "quantity_received": 20,
+          "quantity_accepted": 20
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0619",
+      "po_number": "PO-2026-0303",
+      "received_date": "2026-12-17",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "LMB-20",
+          "quantity_received": 25,
+          "quantity_accepted": 25
+        },
+        {
+          "item_code": "GRL-1200",
+          "quantity_received": 10,
+          "quantity_accepted": 10
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0631",
+      "po_number": "PO-2026-0331",
+      "received_date": "2026-12-06",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "PMP-GR20",
+          "quantity_received": 4,
+          "quantity_accepted": 4
+        },
+        {
+          "item_code": "VLV-DC10",
+          "quantity_received": 6,
+          "quantity_accepted": 6
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0633",
+      "po_number": "PO-2026-0333",
+      "received_date": "2026-12-08",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "VLV-DC10",
+          "quantity_received": 10,
+          "quantity_accepted": 10
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0635",
+      "po_number": "PO-2026-0335",
+      "received_date": "2026-12-09",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "SEL-63",
+          "quantity_received": 40,
+          "quantity_accepted": 40
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0637",
+      "po_number": "PO-2026-0337",
+      "received_date": "2026-12-10",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "FIL-RL10",
+          "quantity_received": 42,
+          "quantity_accepted": 42
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0639",
+      "po_number": "PO-2026-0339",
+      "received_date": "2026-12-11",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "PRG-250",
+          "quantity_received": 30,
+          "quantity_accepted": 30
+        },
+        {
+          "item_code": "SEL-63",
+          "quantity_received": 20,
+          "quantity_accepted": 20
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0641",
+      "po_number": "PO-2026-0341",
+      "received_date": "2026-12-12",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "PMP-GR20",
+          "quantity_received": 3,
+          "quantity_accepted": 3
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0645",
+      "po_number": "PO-2026-0345",
+      "received_date": "2026-12-14",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "VLV-DC10",
+          "quantity_received": 12,
+          "quantity_accepted": 12
+        },
+        {
+          "item_code": "PRG-250",
+          "quantity_received": 10,
+          "quantity_accepted": 10
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0647",
+      "po_number": "PO-2026-0347",
+      "received_date": "2026-12-15",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "SEL-63",
+          "quantity_received": 30,
+          "quantity_accepted": 30
+        }
+      ]
+    },
+    {
+      "grn_number": "GRN-2026-0649",
+      "po_number": "PO-2026-0349",
+      "received_date": "2026-12-16",
+      "received_by": "Stores - Pashamylaram",
+      "lines": [
+        {
+          "item_code": "PMP-GR20",
+          "quantity_received": 2,
+          "quantity_accepted": 2
+        },
+        {
+          "item_code": "FIL-RL10",
+          "quantity_received": 20,
+          "quantity_accepted": 20
+        }
+      ]
+    }
+  ],
+  "historical_invoices": [
+    {
+      "key": "H01",
+      "file": "historical/H01_SLIS-26-27-0211.pdf",
+      "invoice_date": "2026-08-04",
+      "resolution": "clean"
+    },
+    {
+      "key": "H02",
+      "file": "historical/H02_SLIS-26-27-0248.pdf",
+      "invoice_date": "2026-08-28",
+      "resolution": {
+        "action": "approve",
+        "reviewer": "Anitha Rao (AP Lead)",
+        "decided_at": "2026-09-03T11:20:00+05:30",
+        "notes": "Vendor billed bearings from its superseded July price list. Buyer (Ramesh, Procurement) confirmed PO price of 1,780 per unit stands.",
+        "final_outcome": "Vendor issued a credit note for the price difference plus GST; invoice approved net of the credit note.",
+        "credit_note_number": "CN-SLIS-0031",
+        "credit_note_amount": 3304.0
+      }
+    },
+    {
+      "key": "H03",
+      "file": "historical/H03_SLIS-26-27-0290.pdf",
+      "invoice_date": "2026-09-30",
+      "resolution": "clean"
+    },
+    {
+      "key": "H04",
+      "file": "historical/H04_SLIS-26-27-0335.pdf",
+      "invoice_date": "2026-10-27",
+      "resolution": "clean"
+    },
+    {
+      "key": "H05",
+      "file": "historical/H05_GPS-26-27-1187.pdf",
+      "invoice_date": "2026-08-12",
+      "resolution": {
+        "action": "approve",
+        "reviewer": "Rahul Varma (AP Executive)",
+        "decided_at": "2026-08-19T15:05:00+05:30",
+        "notes": "Freight of 12,400 is not on the PO and PO terms are FOR destination. Asked vendor for a freight authorisation; none could be produced.",
+        "final_outcome": "Vendor issued a credit note for the freight plus GST; invoice approved net of the credit note.",
+        "credit_note_number": "CN-GPS-0092",
+        "credit_note_amount": 14632.0
+      }
+    },
+    {
+      "key": "H06",
+      "file": "historical/H06_GPS-26-27-1203.pdf",
+      "invoice_date": "2026-09-05",
+      "resolution": "clean"
+    },
+    {
+      "key": "H07",
+      "file": "historical/H07_GPS-26-27-1241.pdf",
+      "invoice_date": "2026-10-08",
+      "resolution": {
+        "action": "approve",
+        "reviewer": "Anitha Rao (AP Lead)",
+        "decided_at": "2026-10-15T12:40:00+05:30",
+        "notes": "Second unsupported freight charge from this vendor in two months under the same FOR-destination terms. Procurement (Suresh K.) informed and vendor reminded of PO terms in writing.",
+        "final_outcome": "Credit note received for the freight plus GST; invoice approved net. Vendor flagged for procurement review of freight billing.",
+        "credit_note_number": "CN-GPS-0107",
+        "credit_note_amount": 11564.0
+      }
+    },
+    {
+      "key": "H08",
+      "file": "historical/H08_GPS-26-27-1266.pdf",
+      "invoice_date": "2026-11-10",
+      "resolution": {
+        "action": "under_investigation",
+        "reviewer": "Rahul Varma (AP Executive)",
+        "decided_at": "2026-11-14T10:10:00+05:30",
+        "notes": "Stores confirms only 4,600 cartons received against 5,000 invoiced. Awaiting the vendor's delivery challan for the balance 400."
+      }
+    },
+    {
+      "key": "H09",
+      "file": "historical/H09_NFT-2627-0516.pdf",
+      "invoice_date": "2026-08-20",
+      "resolution": "clean"
+    },
+    {
+      "key": "H10",
+      "file": "historical/H10_NFT-2627-0516.pdf",
+      "invoice_date": "2026-09-12",
+      "resolution": {
+        "action": "reject",
+        "reviewer": "Anitha Rao (AP Lead)",
+        "decided_at": "2026-09-14T16:30:00+05:30",
+        "notes": "Same invoice number and amount as NFT/2627/0516, already approved on 25-Aug-2026.",
+        "final_outcome": "Rejected as duplicate. Vendor confirmed the invoice was re-sent by their new billing clerk."
+      }
+    },
+    {
+      "key": "H11",
+      "file": "historical/H11_NFT-2627-0561.pdf",
+      "invoice_date": "2026-10-14",
+      "resolution": "clean"
+    },
+    {
+      "key": "H12",
+      "file": "historical/H12_NFT-2627-0590.pdf",
+      "invoice_date": "2026-11-18",
+      "resolution": "clean"
+    }
+  ]
+}
